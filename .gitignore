@@ -1,0 +1,29 @@
+# Ignore everything by default
+/*
+
+# Keep repository files
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/**
+!/screenshots/
+!/screenshots/**
+!/exports/
+!/exports/**
+
+# Keep only our future custom code
+!/wp-content/
+!/wp-content/themes/
+!/wp-content/plugins/
+
+# Ignore all themes/plugins by default
+/wp-content/themes/*
+/wp-content/plugins/*
+
+# Allow our future custom theme
+!/wp-content/themes/iberianfoods-child/
+!/wp-content/themes/iberianfoods-child/**
+
+# Allow our future custom plugin
+!/wp-content/plugins/iberianfoods-custom/
+!/wp-content/plugins/iberianfoods-custom/**
